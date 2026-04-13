@@ -172,12 +172,12 @@ Example:
 # 9️⃣ Images
 
 ```md
-![diagram](image.png)
+![diagram](../assets/demo.jpg)
 ```
 
 Example:
 
-![diagram](https://via.placeholder.com/300)
+![diagram](../assets/demo.jpg)
 
 ---
 
